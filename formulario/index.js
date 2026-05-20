@@ -10,7 +10,7 @@ servidor.post('/registros', (req, res) => {
     if (!dados.nome) {
         return res.status(400).json({
             erro: "Campo 'nome' é obrigatório."
-        });
+        }); 
     }
 
     console.log(`Dados da requisição! 
